@@ -2080,7 +2080,13 @@
           display: none !important;
         }
       }
-    </style>
+
+/* Selected set wins over the inactive-set hide rule. */
+.practice:has(.question-set:target) .question-set:target{display:block}
+.set-links{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.set-link{aspect-ratio:auto;min-height:58px;display:flex;flex-direction:column;justify-content:center;gap:1px;font-size:14px;font-weight:700}.set-link small{font-size:10px;font-weight:400;opacity:.85}.side-description{line-height:1.8}.set-explainer{padding:13px 16px;margin-bottom:18px;background:#edf3e4;border:1px solid var(--line);border-radius:10px;font-size:12px;color:var(--ink)}.set-explainer strong{display:block;color:var(--teal);margin-bottom:3px}.set-top-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:0 0 19px;padding:13px;border:1px solid var(--line);border-radius:10px;background:#fffdf8;font-size:12px}.set-top-nav a{display:inline-flex;align-items:center;gap:7px;padding:10px 12px;border:1px solid var(--line);border-radius:7px;font-weight:600;color:var(--teal)}.set-top-nav a.next-set{background:var(--teal);color:var(--paper);border-color:var(--teal)}.set-top-nav span{color:var(--muted);font-size:11px}.set-top-nav a:hover{box-shadow:0 0 0 2px #8ca66b44}body:has(#dark-mode:checked) .set-top-nav,body:has(#dark-mode:checked) .set-explainer{background:#1c2a23}.sidebar{position:static}.set-heading{font-size:12px}.set-heading b{font-size:13px}
+@media(max-width:620px){.set-links{grid-template-columns:repeat(5,minmax(0,1fr))}.set-link{min-height:51px;font-size:13px}.set-link small{font-size:9px}.set-top-nav{padding:10px;gap:7px}.set-top-nav a{font-size:11px;padding:10px}.set-explainer{font-size:11px}}
+@media print{.set-top-nav,.set-explainer{display:none!important}.practice:has(.question-set:target) .question-set{display:block!important}}
+</style>
   </head>
   <body id="top">
     <header class="header">
@@ -2360,85 +2366,84 @@
               >Savollar to‘plami
             </h2>
             <p class="side-description">
-              Har bir to‘plamda 30 ta savol.<br />O‘zingizga keraklisini
-              tanlang.
+              Barcha 450 ta savol shu yerda.<br>Quyidan savollar oralig‘ini tanlang.
             </p>
             <nav class="set-links" aria-label="Savollar to‘plamini tanlash">
               <a
                 class="set-link"
                 href="#set-1"
                 aria-label="1-to‘plam, 1 dan 30 gacha savollar"
-                >01</a
+                >01<small>1–30</small></a
               ><a
                 class="set-link"
                 href="#set-2"
                 aria-label="2-to‘plam, 31 dan 60 gacha savollar"
-                >02</a
+                >02<small>31–60</small></a
               ><a
                 class="set-link"
                 href="#set-3"
                 aria-label="3-to‘plam, 61 dan 90 gacha savollar"
-                >03</a
+                >03<small>61–90</small></a
               ><a
                 class="set-link"
                 href="#set-4"
                 aria-label="4-to‘plam, 91 dan 120 gacha savollar"
-                >04</a
+                >04<small>91–120</small></a
               ><a
                 class="set-link"
                 href="#set-5"
                 aria-label="5-to‘plam, 121 dan 150 gacha savollar"
-                >05</a
+                >05<small>121–150</small></a
               ><a
                 class="set-link"
                 href="#set-6"
                 aria-label="6-to‘plam, 151 dan 180 gacha savollar"
-                >06</a
+                >06<small>151–180</small></a
               ><a
                 class="set-link"
                 href="#set-7"
                 aria-label="7-to‘plam, 181 dan 210 gacha savollar"
-                >07</a
+                >07<small>181–210</small></a
               ><a
                 class="set-link"
                 href="#set-8"
                 aria-label="8-to‘plam, 211 dan 240 gacha savollar"
-                >08</a
+                >08<small>211–240</small></a
               ><a
                 class="set-link"
                 href="#set-9"
                 aria-label="9-to‘plam, 241 dan 270 gacha savollar"
-                >09</a
+                >09<small>241–270</small></a
               ><a
                 class="set-link"
                 href="#set-10"
                 aria-label="10-to‘plam, 271 dan 300 gacha savollar"
-                >10</a
+                >10<small>271–300</small></a
               ><a
                 class="set-link"
                 href="#set-11"
                 aria-label="11-to‘plam, 301 dan 330 gacha savollar"
-                >11</a
+                >11<small>301–330</small></a
               ><a
                 class="set-link"
                 href="#set-12"
                 aria-label="12-to‘plam, 331 dan 360 gacha savollar"
-                >12</a
+                >12<small>331–360</small></a
               ><a
                 class="set-link"
                 href="#set-13"
                 aria-label="13-to‘plam, 361 dan 390 gacha savollar"
-                >13</a
+                >13<small>361–390</small></a
               ><a
                 class="set-link"
                 href="#set-14"
                 aria-label="14-to‘plam, 391 dan 420 gacha savollar"
-                >14</a
+                >14<small>391–420</small></a
               ><a
                 class="set-link"
                 href="#set-15"
                 aria-label="15-to‘plam, 421 dan 450 gacha savollar"
-                >15</a
+                >15<small>421–450</small></a
               >
             </nav>
             <div class="side-foot">15 ta to‘plam · Jami 450 ta savol</div>
@@ -2506,7 +2511,7 @@
               >Mustaqil mashq</span
             >
           </div>
-          <details class="mini-guide" id="guide">
+          <div class="set-explainer"><strong>450 ta savol · 15 ta to‘plam</strong>Har bir to‘plamda 30 ta savol bor. Qolgan savollarni ochish uchun raqamli kartochkani yoki “31–60-savollar →” kabi keyingi to‘plam tugmasini bosing.</div><details class="mini-guide" id="guide">
             <summary>
               <span class="icon-link"
                 ><svg
@@ -2555,7 +2560,7 @@
           <section class="question-set" id="set-1" aria-label="1-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 01 / 15</b><span>1–30-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="1-to‘plam navigatsiyasi"><span>Siz birinchi to‘plamdasiz</span><a class="next-set" href="#set-2">31–60-savollar →</a></nav>
             <article class="question" aria-labelledby="q-1">
               <div class="question-top">
                 <span class="question-number">QUESTION 001</span
@@ -4154,13 +4159,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <span>Boshlanishi shu yerdan.</span
-              ><a href="#set-2">Keyingi to‘plam →</a>
+              ><a href="#set-2">Keyingi: 31–60-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-2" aria-label="2-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 02 / 15</b><span>31–60-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="2-to‘plam navigatsiyasi"><a href="#set-1">← 1–30-savollar</a><a class="next-set" href="#set-3">61–90-savollar →</a></nav>
             <article class="question" aria-labelledby="q-31">
               <div class="question-top">
                 <span class="question-number">QUESTION 031</span
@@ -5759,13 +5764,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-1">← Oldingi to‘plam</a
-              ><a href="#set-3">Keyingi to‘plam →</a>
+              ><a href="#set-3">Keyingi: 61–90-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-3" aria-label="3-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 03 / 15</b><span>61–90-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="3-to‘plam navigatsiyasi"><a href="#set-2">← 31–60-savollar</a><a class="next-set" href="#set-4">91–120-savollar →</a></nav>
             <article class="question" aria-labelledby="q-61">
               <div class="question-top">
                 <span class="question-number">QUESTION 061</span
@@ -7389,13 +7394,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-2">← Oldingi to‘plam</a
-              ><a href="#set-4">Keyingi to‘plam →</a>
+              ><a href="#set-4">Keyingi: 91–120-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-4" aria-label="4-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 04 / 15</b><span>91–120-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="4-to‘plam navigatsiyasi"><a href="#set-3">← 61–90-savollar</a><a class="next-set" href="#set-5">121–150-savollar →</a></nav>
             <article class="question" aria-labelledby="q-91">
               <div class="question-top">
                 <span class="question-number">QUESTION 091</span
@@ -9034,13 +9039,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-3">← Oldingi to‘plam</a
-              ><a href="#set-5">Keyingi to‘plam →</a>
+              ><a href="#set-5">Keyingi: 121–150-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-5" aria-label="5-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 05 / 15</b><span>121–150-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="5-to‘plam navigatsiyasi"><a href="#set-4">← 91–120-savollar</a><a class="next-set" href="#set-6">151–180-savollar →</a></nav>
             <article class="question" aria-labelledby="q-121">
               <div class="question-top">
                 <span class="question-number">QUESTION 121</span
@@ -10688,13 +10693,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-4">← Oldingi to‘plam</a
-              ><a href="#set-6">Keyingi to‘plam →</a>
+              ><a href="#set-6">Keyingi: 151–180-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-6" aria-label="6-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 06 / 15</b><span>151–180-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="6-to‘plam navigatsiyasi"><a href="#set-5">← 121–150-savollar</a><a class="next-set" href="#set-7">181–210-savollar →</a></nav>
             <article class="question" aria-labelledby="q-151">
               <div class="question-top">
                 <span class="question-number">QUESTION 151</span
@@ -12539,13 +12544,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-5">← Oldingi to‘plam</a
-              ><a href="#set-7">Keyingi to‘plam →</a>
+              ><a href="#set-7">Keyingi: 181–210-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-7" aria-label="7-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 07 / 15</b><span>181–210-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="7-to‘plam navigatsiyasi"><a href="#set-6">← 151–180-savollar</a><a class="next-set" href="#set-8">211–240-savollar →</a></nav>
             <article class="question" aria-labelledby="q-181">
               <div class="question-top">
                 <span class="question-number">QUESTION 181</span
@@ -14457,13 +14462,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-6">← Oldingi to‘plam</a
-              ><a href="#set-8">Keyingi to‘plam →</a>
+              ><a href="#set-8">Keyingi: 211–240-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-8" aria-label="8-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 08 / 15</b><span>211–240-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="8-to‘plam navigatsiyasi"><a href="#set-7">← 181–210-savollar</a><a class="next-set" href="#set-9">241–270-savollar →</a></nav>
             <article class="question" aria-labelledby="q-211">
               <div class="question-top">
                 <span class="question-number">QUESTION 211</span
@@ -16346,13 +16351,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-7">← Oldingi to‘plam</a
-              ><a href="#set-9">Keyingi to‘plam →</a>
+              ><a href="#set-9">Keyingi: 241–270-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-9" aria-label="9-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 09 / 15</b><span>241–270-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="9-to‘plam navigatsiyasi"><a href="#set-8">← 211–240-savollar</a><a class="next-set" href="#set-10">271–300-savollar →</a></nav>
             <article class="question" aria-labelledby="q-241">
               <div class="question-top">
                 <span class="question-number">QUESTION 241</span
@@ -18281,13 +18286,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-8">← Oldingi to‘plam</a
-              ><a href="#set-10">Keyingi to‘plam →</a>
+              ><a href="#set-10">Keyingi: 271–300-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-10" aria-label="10-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 10 / 15</b><span>271–300-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="10-to‘plam navigatsiyasi"><a href="#set-9">← 241–270-savollar</a><a class="next-set" href="#set-11">301–330-savollar →</a></nav>
             <article class="question" aria-labelledby="q-271">
               <div class="question-top">
                 <span class="question-number">QUESTION 271</span
@@ -20213,13 +20218,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-9">← Oldingi to‘plam</a
-              ><a href="#set-11">Keyingi to‘plam →</a>
+              ><a href="#set-11">Keyingi: 301–330-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-11" aria-label="11-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 11 / 15</b><span>301–330-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="11-to‘plam navigatsiyasi"><a href="#set-10">← 271–300-savollar</a><a class="next-set" href="#set-12">331–360-savollar →</a></nav>
             <article class="question" aria-labelledby="q-301">
               <div class="question-top">
                 <span class="question-number">QUESTION 301</span
@@ -22092,13 +22097,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-10">← Oldingi to‘plam</a
-              ><a href="#set-12">Keyingi to‘plam →</a>
+              ><a href="#set-12">Keyingi: 331–360-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-12" aria-label="12-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 12 / 15</b><span>331–360-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="12-to‘plam navigatsiyasi"><a href="#set-11">← 301–330-savollar</a><a class="next-set" href="#set-13">361–390-savollar →</a></nav>
             <article class="question" aria-labelledby="q-331">
               <div class="question-top">
                 <span class="question-number">QUESTION 331</span
@@ -23965,13 +23970,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-11">← Oldingi to‘plam</a
-              ><a href="#set-13">Keyingi to‘plam →</a>
+              ><a href="#set-13">Keyingi: 361–390-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-13" aria-label="13-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 13 / 15</b><span>361–390-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="13-to‘plam navigatsiyasi"><a href="#set-12">← 331–360-savollar</a><a class="next-set" href="#set-14">391–420-savollar →</a></nav>
             <article class="question" aria-labelledby="q-361">
               <div class="question-top">
                 <span class="question-number">QUESTION 361</span
@@ -25887,13 +25892,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-12">← Oldingi to‘plam</a
-              ><a href="#set-14">Keyingi to‘plam →</a>
+              ><a href="#set-14">Keyingi: 391–420-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-14" aria-label="14-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 14 / 15</b><span>391–420-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="14-to‘plam navigatsiyasi"><a href="#set-13">← 361–390-savollar</a><a class="next-set" href="#set-15">421–450-savollar →</a></nav>
             <article class="question" aria-labelledby="q-391">
               <div class="question-top">
                 <span class="question-number">QUESTION 391</span
@@ -27815,13 +27820,13 @@
             </div>
             <nav class="page-bottom" aria-label="To‘plamlar orasida o‘tish">
               <a href="#set-13">← Oldingi to‘plam</a
-              ><a href="#set-15">Keyingi to‘plam →</a>
+              ><a href="#set-15">Keyingi: 421–450-savollar →</a>
             </nav>
           </section>
           <section class="question-set" id="set-15" aria-label="15-to‘plam">
             <div class="set-heading">
               <b>TO‘PLAM 15 / 15</b><span>421–450-savollar</span>
-            </div>
+            </div><nav class="set-top-nav" aria-label="15-to‘plam navigatsiyasi"><a href="#set-14">← 391–420-savollar</a><a class="next-set" href="#set-1">Boshidan mashq qilish ↺</a></nav>
             <article class="question" aria-labelledby="q-421">
               <div class="question-top">
                 <span class="question-number">QUESTION 421</span
